@@ -194,7 +194,9 @@
             method="post"
             action="{{ url_for('admin_eq_delete', eq_id=item['id']) }}"
             style="display: none;"
-        ></form>
+        >
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        </form>
     {% endfor %}
 
 </div>
